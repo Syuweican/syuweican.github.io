@@ -9,56 +9,39 @@ redirect_from:
 
 {% include base_path %}
 
+Positions
+======
+* **Assistant Professor**, General Education Center, Wenzao Ursuline University of Languages, Kaohsiung, Taiwan (2026–present)
+* **Project Associate Professor**, General Education Center, Wenzao Ursuline University of Languages (until 2026)
+
+<!-- Education: add your degrees here, e.g.
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Ph.D. in Physics, ..., year
+-->
 
-Work experience
+Research interests
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* Analogue gravity in Bose–Einstein condensates
+* Quasinormal modes, quasi-bound states and Regge poles; spectral instability
+* Tidal Love numbers of black holes and exotic compact objects
+* Analogue Hawking radiation and entanglement
+* Open quantum systems, quantum field theory in curved spacetime, effective field theory
 
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Talks
+
+Talks and posters
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
-  
+
 Teaching
 ======
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
