@@ -16,7 +16,6 @@ Positions
 * **Assistant Professor**, General Education Center, Wenzao Ursuline University of Languages, Kaohsiung (2026–present)
 * **Project Assistant Professor**, General Education Center, Wenzao Ursuline University of Languages (2025–2026)
 * **Postdoctoral Researcher**, Department of Physics, National Dong Hwa University, Hualien (2022–2025)
-* **Research Assistant**, Department of Physics, National Dong Hwa University (2010–2012)
 
 Education
 ======
