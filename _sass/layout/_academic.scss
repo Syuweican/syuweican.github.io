@@ -1,0 +1,106 @@
+/* ==========================================================================
+   Minimal academic style (overrides)
+   ========================================================================== */
+
+html { font-size: 17px; }
+
+body {
+  font-family: $academic-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+p, li { line-height: 1.7; }
+
+/* Links: accent colour, underline on hover only */
+a { text-decoration: none; }
+.page__content a, .archive a { text-decoration: none; border-bottom: 1px solid transparent; }
+.page__content a:hover, .archive a:hover { border-bottom-color: currentColor; }
+
+/* Top navigation */
+.masthead {
+  border-bottom: 1px solid var(--academic-rule);
+  font-family: $academic-sans;
+}
+.masthead__menu-item a { font-size: 0.82rem; letter-spacing: 0.02em; }
+.masthead__menu-item--lg a {
+  font-family: $academic-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.greedy-nav a:hover { color: var(--academic-accent); }
+.greedy-nav .visible-links a:before { background: var(--academic-accent); height: 2px; }
+
+/* Page title and section headings */
+.page__title {
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 0.6em;
+}
+.page__content h1 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--academic-accent);
+  margin: 2em 0 0.7em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--academic-rule);
+}
+.page__content h2 {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--academic-accent);
+  border-bottom: none;
+  margin-top: 1.8em;
+}
+.page__content ul li { margin-bottom: 0.35em; }
+
+/* Sidebar */
+.author__avatar img {
+  border-radius: 50%;
+  border: 1px solid var(--academic-rule);
+  padding: 3px;
+}
+.sidebar .author__name {
+  font-family: $academic-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+.author__bio {
+  font-family: $academic-sans;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+.author__urls { font-family: $academic-sans; }
+.author__urls li { font-size: 0.78rem; }
+
+/* Publication and talk lists */
+.archive h2 {
+  font-family: $academic-sans;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--academic-accent);
+  border-bottom: 1px solid var(--academic-rule);
+  margin-top: 2em;
+}
+.archive hr { display: none; }
+.archive__item {
+  padding: 0.9em 0 1em;
+  border-bottom: 1px solid var(--academic-rule);
+}
+.archive__item-title {
+  font-family: $academic-serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 0.25em;
+}
+.archive__item-title a { color: var(--global-text-color); }
+.archive__item-title a:hover { color: var(--academic-accent); }
+.archive__item p { font-size: 0.92rem; margin: 0.25em 0; }
+.archive__item-excerpt { color: var(--global-text-color-light); }
+.page__meta { font-family: $academic-sans; font-size: 0.75rem; }
+
+/* Footer */
+.page__footer { font-family: $academic-sans; font-size: 0.75rem; }

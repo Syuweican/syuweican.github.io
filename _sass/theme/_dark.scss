@@ -35,6 +35,8 @@ $sidebar-screen-min-width   : 1024px;
 
 /* Dark theme for the site */
 html[data-theme="dark"] {
+    --academic-accent                   : #9cc3e6;
+    --academic-rule                     : #3a3f44;
     --global-base-color                 : #{$background};
     --global-bg-color                   : #{$background};
     --global-footer-bg-color            : #{$background};

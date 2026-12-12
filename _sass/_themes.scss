@@ -39,8 +39,10 @@ $type-size-6                : 0.75em;   // ~12px
 $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
 
-$global-font-family         : $sans-serif;
-$header-font-family         : $sans-serif;
+$academic-serif             : "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+$academic-sans              : "Inter", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$global-font-family         : $academic-serif;
+$header-font-family         : $academic-serif;
 $caption-font-family        : $serif;
 
 /* ==========================================================================
