@@ -21,7 +21,7 @@ In two-component BECs, the gapped (spin) mode behaves like a massive field. We s
 
 Open quantum systems and quantum fields
 ------
-Earlier work used influence-functional methods for **stochastic gravity analogues** ([PRD 99, 104011](https://doi.org/10.1103/PhysRevD.99.104011)), **entanglement of oscillators in different heat baths** ([J. Phys. B 54, 055501](https://doi.org/10.1088/1361-6455/abde53)) and **quantum loop effects in ultra-slow-roll inflation** ([PRD 101, 025013](https://doi.org/10.1103/PhysRevD.101.025013)).
+Earlier work covered **stochastic gravity analogues** ([PRD 99, 104011](https://doi.org/10.1103/PhysRevD.99.104011)), **entanglement of oscillators in different heat baths** ([J. Phys. B 54, 055501](https://doi.org/10.1088/1361-6455/abde53)), **regular and chaotic collective atomic motion in binary BECs** ([PRA 101, 063622](https://doi.org/10.1103/PhysRevA.101.063622)) and **quantum loop effects in ultra-slow-roll inflation** ([PRD 101, 025013](https://doi.org/10.1103/PhysRevD.101.025013)).
 
 Collaborators
 ------

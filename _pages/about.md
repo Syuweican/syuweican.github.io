@@ -1,13 +1,13 @@
 ---
 permalink: /
-title: "Wei-Can Syu"
+title: "Wei-Can Syu 徐維燦"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an Assistant Professor at the [General Education Center](https://www.wzu.edu.tw/), Wenzao Ursuline University of Languages, in Kaohsiung, Taiwan. I am a theoretical physicist working on **analogue gravity**: using laboratory quantum fluids, especially Bose–Einstein condensates (BECs), to model black holes and study effects that are hard or impossible to observe in astrophysics.
+I am an Assistant Professor at the [General Education Center](https://www.wzu.edu.tw/), Wenzao Ursuline University of Languages, in Kaohsiung, Taiwan. I received my Ph.D. in physics from National Dong Hwa University in 2022 and was a postdoctoral researcher there until 2025. I am a theoretical physicist working on **analogue gravity**: using laboratory quantum fluids, especially Bose–Einstein condensates (BECs), to model black holes and study effects that are hard or impossible to observe in astrophysics.
 
 Research interests
 ======
@@ -30,7 +30,7 @@ I teach general-education science courses for language-major students, including
 
 中文簡介
 ======
-我目前是文藻外語大學通識教育中心專任助理教授。研究領域為類比重力（analogue gravity），利用玻色–愛因斯坦凝聚體等量子流體模擬黑洞，探討準正則模（QNM）、Regge 極點、潮汐 Love 數與類比霍金輻射等問題。教學上開設以語言學院學生為對象的通識科學課程，結合量子物理、半導體與動手做實驗。
+徐維燦，現任文藻外語大學通識教育中心專任助理教授，國立東華大學物理博士（2022），曾任東華大學物理系博士後研究員。研究領域為類比重力（analogue gravity），利用玻色–愛因斯坦凝聚體等量子流體模擬黑洞，探討準正則模（QNM）、Regge 極點、潮汐 Love 數與類比霍金輻射等問題。教學上開設以語言學院學生為對象的通識科學課程，結合量子物理、半導體與動手做實驗。
 
 Contact
 ======
