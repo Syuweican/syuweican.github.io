@@ -1,6 +1,7 @@
 ---
 title: "External magnetic fields and the chiral phase transition in QED at nonzero chemical potential"
 collection: publications
+arxiv: '1307.8222'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee, C. N. Leung'
 category: preprints
 permalink: /publication/2013-07-31-chiral-qed-magnetic

@@ -1,6 +1,8 @@
 ---
 title: "Quantum loop effects to the power spectrum of primordial perturbations during ultra slow-roll inflation"
 collection: publications
+arxiv: '1907.13089'
+doi: '10.1103/PhysRevD.101.025013'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee, K.-W. Ng'
 category: manuscripts
 permalink: /publication/2020-01-15-quantum-loop-usr-inflation

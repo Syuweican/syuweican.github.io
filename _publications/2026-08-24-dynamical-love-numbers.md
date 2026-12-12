@@ -1,6 +1,7 @@
 ---
 title: "Dynamical Love numbers of analogue rotating black and white holes"
 collection: publications
+arxiv: '2608.23496'
 authors: 'S. Datta, <b>W.-C. Syu</b>, D.-S. Lee'
 category: preprints
 permalink: /publication/2026-08-24-dynamical-love-numbers

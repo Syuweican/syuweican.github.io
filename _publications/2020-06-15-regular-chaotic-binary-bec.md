@@ -1,6 +1,8 @@
 ---
 title: "Regular and chaotic behavior of collective atomic motion in two-component Bose-Einstein condensates"
 collection: publications
+arxiv: '2001.07379'
+doi: '10.1103/PhysRevA.101.063622'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee, C.-Y. Lin'
 category: manuscripts
 permalink: /publication/2020-06-15-regular-chaotic-binary-bec

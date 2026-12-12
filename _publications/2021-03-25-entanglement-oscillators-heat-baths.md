@@ -1,6 +1,8 @@
 ---
 title: "Entanglement of quantum oscillators coupled to different heat baths"
 collection: publications
+arxiv: '2007.00288'
+doi: '10.1088/1361-6455/abde53'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee, C.-P. Yeh'
 category: manuscripts
 permalink: /publication/2021-03-25-entanglement-oscillators-heat-baths

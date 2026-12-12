@@ -1,6 +1,8 @@
 ---
 title: "Regge poles of analogous rotating black holes in binary Bose-Einstein condensates: The gapped excitations"
 collection: publications
+arxiv: '2507.15403'
+doi: '10.1103/f35l-5snv'
 authors: '<b>W.-C. Syu</b>, T. Hsieh, D.-S. Lee'
 category: manuscripts
 permalink: /publication/2025-09-05-regge-poles-binary-bec

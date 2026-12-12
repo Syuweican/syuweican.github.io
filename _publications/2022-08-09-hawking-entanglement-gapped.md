@@ -1,6 +1,8 @@
 ---
 title: "Analogous Hawking radiation and quantum entanglement in two-component Bose-Einstein condensates: The gapped excitations"
 collection: publications
+arxiv: '2204.10790'
+doi: '10.1103/PhysRevD.106.044016'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee, C.-Y. Lin'
 category: manuscripts
 permalink: /publication/2022-08-09-hawking-entanglement-gapped

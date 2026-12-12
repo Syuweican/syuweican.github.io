@@ -104,3 +104,36 @@ a { text-decoration: none; }
 
 /* Footer */
 .page__footer { font-family: $academic-sans; font-size: 0.75rem; }
+
+/* Item titles are h2 too: keep them as normal serif titles */
+.archive h2.archive__item-title {
+  font-family: $academic-serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+  border-bottom: none;
+  margin-top: 0;
+  color: var(--global-text-color);
+}
+
+/* Journal / arXiv link pills */
+.pub-links a {
+  display: inline-block;
+  font-family: $academic-sans;
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.1em 0.65em;
+  margin-right: 0.5em;
+  border: 1px solid var(--academic-accent);
+  border-radius: 3px;
+  color: var(--academic-accent);
+}
+.pub-links a:hover {
+  background: var(--academic-accent);
+  color: var(--global-bg-color);
+  border-bottom-color: var(--academic-accent);
+}
+
+/* Let long sidebar lines wrap */
+.author__urls li { white-space: normal; overflow: visible; text-overflow: clip; }

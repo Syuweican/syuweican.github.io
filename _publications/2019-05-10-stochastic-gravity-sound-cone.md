@@ -1,6 +1,8 @@
 ---
 title: "Analogue stochastic gravity phenomena in two-component Bose-Einstein condensates: Sound cone fluctuations"
 collection: publications
+arxiv: '1901.11187'
+doi: '10.1103/PhysRevD.99.104011'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee, C.-Y. Lin'
 category: manuscripts
 permalink: /publication/2019-05-10-stochastic-gravity-sound-cone

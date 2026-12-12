@@ -1,6 +1,8 @@
 ---
 title: "Acoustic quasibound states and tachyonic instabilities from binary Bose-Einstein condensates"
 collection: publications
+arxiv: '2402.02557'
+doi: '10.1103/PhysRevD.110.044017'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee'
 category: manuscripts
 permalink: /publication/2024-08-01-quasibound-tachyonic

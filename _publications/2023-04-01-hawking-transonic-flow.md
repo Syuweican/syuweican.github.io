@@ -1,6 +1,8 @@
 ---
 title: "Analogous Hawking radiation from gapped excitations in a transonic flow of binary Bose-Einstein condensates"
 collection: publications
+arxiv: '2212.06063'
+doi: '10.1103/PhysRevD.107.084049'
 authors: '<b>W.-C. Syu</b>, D.-S. Lee'
 category: manuscripts
 permalink: /publication/2023-04-01-hawking-transonic-flow
