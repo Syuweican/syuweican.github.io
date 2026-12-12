@@ -42,24 +42,11 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
-Talks and posters
+Conference presentations
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
+**Oral presentations**
+* <b>W.-C. Syu</b>, "Regge poles of analogous rotating black holes in binary Bose-Einstein condensates," 2026 Annual Meeting of the Physical Society of Taiwan (TPS 2026), National Chung Cheng University, Chiayi, Taiwan, January 2026.
+* <b>W.-C. Syu</b>, "Analogous Hawking radiation in 1+1D Bose-Einstein condensates: exact results in the transonic profile," 2023 Annual Meeting of the Physical Society of Taiwan (TPS 2023), Taiwan, 2023.
 
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-
-Student mentoring
-======
-* 2026: Training student teams for the national vocational-university hackathon (技職盃黑客松競賽)
-* 2025: Wenzao student team (German and Southeast Asian Studies majors) selected for the national round of the vocational-university hackathon (技職盃黑客松競賽，入選全國賽)
-
-University service
-======
-* Host, Wenzao STEAM Academic Forum (文藻STEAM學術討論論壇)
-* 2025 Wenzao STEAM Cup Minecraft physical-space design competition (文藻Stream盃Minecraft實體化虛轉實空間設計競賽)
+**Poster presentations**
+* <b>W.-C. Syu</b>, "Quasi-bound states and Regge poles of analogue rotating black holes in binary BECs," From Black Holes to the Cosmos: Matt Visser's Journey through Space and Time, SISSA, Trieste, Italy, August 24–28, 2026.
