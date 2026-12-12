@@ -28,10 +28,6 @@ Teaching
 ======
 I teach general-education science courses for language-major students, including *A Journey into the Quantum World* (量子世界之旅) and hands-on physics STEAM courses. I like to teach with experiments and activities students can build with their own hands.
 
-中文簡介
-======
-徐維燦，現任文藻外語大學通識教育中心專任助理教授，國立東華大學物理博士（2022），曾任東華大學物理系博士後研究員。研究領域為類比重力（analogue gravity），利用玻色–愛因斯坦凝聚體等量子流體模擬黑洞，探討準正則模（QNM）、Regge 極點、潮汐 Love 數與類比霍金輻射等問題。教學上開設以語言學院學生為對象的通識科學課程，結合量子物理、半導體與動手做實驗。
-
 Contact
 ======
 - Email: syuweican [at] gmail.com
