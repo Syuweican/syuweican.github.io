@@ -8,3 +8,5 @@ Personal academic site built on the [Academic Pages](https://github.com/academic
 - Profile photo: replace `images/profile.png`
 
 Local preview: `bundle install && bundle exec jekyll serve`
+
+Live site: https://syuweican.github.io
